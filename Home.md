@@ -23,3 +23,4 @@ With this event system library, you will be able to create an event-driven archi
 # List of articles
 
 - [How to manage event execution priority](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/Event-execution-priority)
+- [How to manage event execution flow cancellation](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/Cancelling-event-flow)
