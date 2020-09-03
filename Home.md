@@ -20,7 +20,14 @@ With this event system library, you will be able to create an event-driven archi
 </dependency>
 ```
 
-# List of articles
+# Basic concepts articles
+
+- [How to create an event](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/How-to-create-an-event)
+- [How to listen to an event.](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/How-to-listen-to-an-event)
+- [How to register an event manager.](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/Register-an-event-manager)
+- [How to register an event listener to an event manager.](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/Register-an-event-listener-to-the-event-manager)
+
+# Advanced concepts articles
 
 - [How to manage event execution priority](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/Event-execution-priority)
 - [How to manage event execution flow cancellation](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/Cancelling-event-flow)
