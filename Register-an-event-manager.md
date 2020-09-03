@@ -20,3 +20,7 @@ public class Main {
 ```
 
 [More information about execution priority.](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/Event-execution-priority)
+
+[More information about how to listen to an event.](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/How-to-listen-to-an-event)
+
+[More information about how to register an event listener to an event manager.](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/Register-an-event-listener-to-the-event-manager)
