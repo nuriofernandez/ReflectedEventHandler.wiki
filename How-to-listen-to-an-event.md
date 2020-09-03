@@ -71,3 +71,5 @@ public class MessageListener implements EventListener {
 ```
 
 And we have our event listener done! _Remember that you can create too many handlers as you want in a single class._
+
+You should register your event listener to your event manager. **Your handlers won't work without that.** [Click here to view more information](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/Register-an-event-listener-to-the-event-manager)
