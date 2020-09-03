@@ -18,3 +18,5 @@ public class Main {
 
 }
 ```
+
+[More information about execution priority.](https://github.com/xXNurioXx/ReflectedEventHandler/wiki/Event-execution-priority)
