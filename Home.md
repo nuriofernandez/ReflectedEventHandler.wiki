@@ -15,7 +15,7 @@ With this event system library, you will be able to create an event-driven archi
 <dependency>
     <groupId>me.nurio</groupId>
     <artifactId>events</artifactId>
-    <version>0.0.3</version>
+    <version>0.0.5</version>
     <scope>compile</scope>
 </dependency>
 ```
