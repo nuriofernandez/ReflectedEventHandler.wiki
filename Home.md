@@ -7,7 +7,7 @@ With this event system library, you will be able to create an event-driven archi
 ```xml
 <repository>
     <id>nurio-repo</id>
-    <url>https://nurio.me/repo/mvn/</url>
+    <url>https://maven.nurio.me/</url>
 </repository>
 ```
 
